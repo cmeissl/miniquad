@@ -1125,7 +1125,7 @@ where
         (display.client.wl_display_dispatch)(display.display);
         (display.client.wl_display_dispatch)(display.display);
 
-        display.init_data_device();
+        //display.init_data_device();
         display.init_pointer_context();
 
         let mut libegl = egl::LibEgl::try_load().ok()?;
